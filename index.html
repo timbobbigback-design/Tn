@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PixelFlix — a fun movie discovery and mini-game hub.">
+  <title>PixelFlix | Movies & Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">▶</span> PIXEL<span>FLIX</span></a>
+    <nav>
+      <a href="#movies">Movies</a>
+      <a href="#games">Games</a>
+    </nav>
+    <a class="small-link" href="#about">About</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT BREAK STARTS HERE</p>
+        <h1>Press play.<br><span>Have fun.</span></h1>
+        <p class="hero-text">Discover movies, explore favorites, and play quick games — all in one place.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#movies">Explore movies</a>
+          <a class="button secondary" href="#games">Play a game</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative movie and game artwork">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="poster-stack">
+          <div class="mini-poster poster-a"><span>THE<br>UNKNOWN</span><b>✦</b></div>
+          <div class="mini-poster poster-b"><span>NEON<br>NIGHTS</span><b>◈</b></div>
+          <div class="mini-poster poster-c"><span>PIXEL<br>QUEST</span><b>◆</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="movies">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR NEXT FAVORITE</p><h2>Movie <span>spotlight</span></h2></div>
+        <label class="search-wrap"><span>⌕</span><input id="movieSearch" type="search" placeholder="Search movies..." aria-label="Search movies"></label>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Adventure">Adventure</button>
+        <button class="filter" data-filter="Animation">Animation</button>
+        <button class="filter" data-filter="Sci-Fi">Sci-Fi</button>
+        <button class="filter" data-filter="Comedy">Comedy</button>
+      </div>
+      <div class="movie-grid" id="movieGrid"></div>
+      <p class="fine-print">Movie entries are examples for discovering titles, not streams. Use official services or the movie studio's site to watch.</p>
+    </section>
+
+    <section class="section games-section" id="games">
+      <div class="section-heading">
+        <div><p class="eyebrow">TAKE A QUICK BREAK</p><h2>Arcade <span>corner</span></h2></div>
+        <p class="section-note">Three tiny games, built right into this page.</p>
+      </div>
+      <div class="game-grid">
+        <article class="game-card">
+          <div class="game-icon">🎯</div><h3>Click Dash</h3>
+          <p>Click the target as many times as you can in 10 seconds.</p>
+          <div class="game-stat">Score: <strong id="score">0</strong> <span>·</span> Time: <strong id="time">10</strong>s</div>
+          <button class="target" id="target" aria-label="Click target">✦</button>
+          <button class="button primary game-button" id="startClick">Start game</button>
+          <p class="game-message" id="clickMessage" aria-live="polite">Ready when you are.</p>
+        </article>
+        <article class="game-card">
+          <div class="game-icon">🧠</div><h3>Number Guess</h3>
+          <p>I'm thinking of a number from 1 to 20. Can you find it?</p>
+          <form id="guessForm" class="guess-form">
+            <input id="guessInput" type="number" min="1" max="20" placeholder="1–20" required>
+            <button class="button primary" type="submit">Guess</button>
+          </form>
+          <p class="game-message" id="guessMessage" aria-live="polite">Make your first guess!</p>
+          <button class="text-button" id="newNumber">New number</button>
+        </article>
+        <article class="game-card">
+          <div class="game-icon">⚡</div><h3>Reaction Test</h3>
+          <p>Wait for green, then click as fast as you can.</p>
+          <button class="reaction-pad" id="reactionPad">Click to begin</button>
+          <p class="game-message" id="reactionMessage" aria-live="polite">Your best time: —</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">MADE FOR FUN</p><h2>Small breaks.<br><span>Big vibes.</span></h2></div>
+      <p>PixelFlix is a simple front-end demo. Customize the movie list, colors, and games, then publish it using a static website host such as GitHub Pages.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">▶</span> PIXEL<span>FLIX</span></a><p>Made for fun · Be sure to follow the rules that apply on your network.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
